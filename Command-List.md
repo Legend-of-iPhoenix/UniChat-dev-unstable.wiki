@@ -4,4 +4,5 @@ Here is a list of commands for `[iPhoenixBot]`. More will eventually be added in
 * `~spam -> Please stop spamming.`
 * `~releasethebots -> THE BOTS HAVE BEEN RELEASED!!!`
 * `~stophating -> It has "Beta" in the title for a reason.`
-* `~commandlist (~factoids) -> (link to this page)` 
+* `~commandlist (~factoids, ~commands) -> (link to this page)` 
+* `~bad -> That's so bad, it's almost impressive` (credit to TheLastMillennial)
