@@ -6,3 +6,4 @@ Here is a list of commands for `[iPhoenixBot]`. More will eventually be added in
 * `~stophating -> It has "Beta" in the title for a reason.`
 * `~commandlist (~factoids, ~commands) -> (link to this page)` 
 * `~bad -> That's so bad, it's almost impressive` (credit to TheLastMillennial)
+* `~profile <username> -> (link to <username>’s profile)`
